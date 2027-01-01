@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.33.0.1"
+  version: "0.33.0.2"
 
 package:
   name: wgpudawn
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/w/wgpudawn/wgpudawn-${{ version }}.tar.gz
-  sha256: b19f4ff3c2e036f10bde9cb989b4079d39c734927b35b2b83d4e8dadf8e3a42e
+  sha256: 5afc51f342f66b7ae7136368bef36cbe6a64960f3fa8c13639fd2bc43716c753
 
 build:
   # One more than the build number of the same version on conda-forge
@@ -81,7 +81,6 @@ tests:
         - imageio
         - anyio
         - trio
-        - rendercanvas >=2.4.0
     script:
       - pip check
       - python -c "import wgpudawn.backends.dawn as d; print(d.__version__)"
