@@ -136,8 +136,6 @@ ${DOCKER_EXECUTABLE} run ${DOCKER_RUN_ARGS} \
            -e remote_url \
            -e sha \
            -e BINSTAR_TOKEN \
-           -e FEEDSTOCK_TOKEN \
-           -e STAGING_BINSTAR_TOKEN \
            "${DOCKER_IMAGE}" \
            bash \
            "/opt/conda-bld/feedstock_root/${PROVIDER_DIR}/build_steps.sh"
